@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp /Users/astro/text_to_sql/temp_scaffold/index.html /Users/astro/text_to_sql/index.html)",
+      "Bash(cp /Users/astro/text_to_sql/temp_scaffold/package.json /Users/astro/text_to_sql/package.json)",
+      "Bash(cp /Users/astro/text_to_sql/temp_scaffold/eslint.config.js /Users/astro/text_to_sql/eslint.config.js)",
+      "Bash(cp /Users/astro/text_to_sql/temp_scaffold/vite.config.js /Users/astro/text_to_sql/vite.config.js)",
+      "Bash(cp -r /Users/astro/text_to_sql/temp_scaffold/src /Users/astro/text_to_sql/src)",
+      "Bash(npm run:*)",
+      "Bash(npm install:*)"
+    ]
+  }
+}
